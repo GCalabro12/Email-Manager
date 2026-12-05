@@ -3,11 +3,11 @@
   "id": "email-manager",
   "app": "Email Manager",
   "version": null,
-  "estado": "aviso",
-  "mensaje": "3 correos requieren acción",
+  "estado": "ok",
+  "mensaje": "Nada urgente hoy",
   "cifras": [
     {
-      "valor": 3,
+      "valor": 0,
       "etiqueta": "🔴 acción"
     },
     {
@@ -19,6 +19,6 @@
       "etiqueta": "revisados"
     }
   ],
-  "actualizado": "2026-12-04T10:10:36+01:00",
+  "actualizado": "2026-12-05T10:14:42+01:00",
   "frecuencia_horas": 24
 }
