@@ -11,7 +11,7 @@
       "etiqueta": "🔴 acción"
     },
     {
-      "valor": 11,
+      "valor": 10,
       "etiqueta": "🟡 leer"
     },
     {
@@ -19,6 +19,6 @@
       "etiqueta": "revisados"
     }
   ],
-  "actualizado": "2026-12-14T14:40:15+01:00",
+  "actualizado": "2026-12-14T14:44:09+01:00",
   "frecuencia_horas": 24
 }
